@@ -10,7 +10,14 @@ FIXME
 
 ### What we used
 
-FIXME - Slack
+FIXME
+* Python
+* Google App Engine
+* Azure
+* Android
+* Pebble
+* Slack
+* Github
 
 ### What we gained
 
