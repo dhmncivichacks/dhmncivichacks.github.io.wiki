@@ -14,6 +14,14 @@ Next we built several single-purpose applications to use the platform. An Androi
 
 Our initial data purpose/focus was intentionally small to create a low barrier to participation. "Is it Recycling Week?"!
 
+### How do we get data?
+
+Some cites (like Appleton) have the data available on their websites in a format that's easy to read by computers, some cities require some effort to get data from a PDF.  In any case, we're always looking for help to find someone to support data for new cities!
+
+### Sharing data in a common format increases the value of that data
+
+The more data you get in a common format, the more people that data can help, and the more likely it is that data will be used.
+
 ### What we used
 
 FIXME - While important, we should not belabor this section as it can have an overwhelming affect on newcomers.
