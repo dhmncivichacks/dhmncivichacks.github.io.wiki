@@ -18,7 +18,7 @@ Our initial data purpose/focus was intentionally small to create a low barrier t
 
 Some cites (like Appleton) have the data available on their websites in a format that's easy to read by computers, some cities require some effort to get data from a PDF.  In any case, we're always looking for help to find someone to support data for new cities!
 
-In other cases, we were able to acquire data by contacting the Outagamie County GIS department.
+In other cases, we were able to acquire GIS data by contacting the Outagamie County Planning Department.
 
 ### Sharing data in a common format increases the value of that data
 
