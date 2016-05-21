@@ -13,6 +13,8 @@ You dont need permission to do good.
 
 hackathon
 
+---
+
 bob took time energy to email call and meet in person with the City of Appleton
 and because  of that, we had a hackathon with
 if you want something to happen
@@ -25,7 +27,7 @@ initial idea started, then (people clustered around ideas)
 
 diversity in tech/ people
 
-
+---
 
 learned to reach out to our local government to get data
 
