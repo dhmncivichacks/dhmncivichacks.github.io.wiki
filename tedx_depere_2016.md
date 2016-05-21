@@ -35,15 +35,14 @@ diversity in tech/ people
 
 **Mike Rosack**
 
-learned to reach out to our local government to get data
+* Mike P had already been working on getting data out of appleton's website in a usable format
+* Ross was working on using Mike's data to display recycling information on his pebble
+* Mike R liked what Mike and Ross were doing but he lived in a different city
+* Chris wanted to help but had a hard time finding data for Kaukauna
+* Everyone had similar goals but needed to work together to realize them, without forming a group we never would have got as much done
 
-clustered around ideas
+* Show screenshots of apps
 
-api locator
-pebble
-android
-crime data
+* Talk about projects going on nationwide (little free libraries / FAQ honolulu)
 
-tedx talk
-
-little free libraries / FAQ honolulu /
+* Just get involved and start hacking!
