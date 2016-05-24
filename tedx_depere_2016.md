@@ -27,7 +27,7 @@ Bob Waldron single-handedly organized the first civic hackathon in Appleton, whi
 * designing and printing the t-shirts
 * producing a ton of content for the DHMN Civic Hackathon blog to raise awareness
 
-At the event, technical and non-technical people clustered around ideas they found interesting and collaborated to make those ideas happen. We had about 12 different projects people worked on that day. Some of them were problems that we ourselves had which made them more interesting for us to work on, but we all had diverse backgrounds, and that led to a wider breadth of progress.
+At the event, technical and non-technical people clustered around ideas they found interesting and collaborated to make those ideas happen. We had about 12 different projects people worked on that day. Some of them were problems that we ourselves had which made them more interesting for us to work on, but we all had different areas of exertise, and that led to a wider breadth of progress.
 
 ## What have we done since then?
 
